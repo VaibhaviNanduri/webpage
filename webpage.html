@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vaibhavi Nanduri</title>
+    <link rel="stylesheet" type
+</head>
+<body>
+    <style>
+        body{
+            background-color: pink;
+        }
+    </style>
+
+    <h1>My Profile</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#register">Registration</a>
+        <a href="#login">Login</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome!</h2>
+        <img src="c:\Users\vaibh\Downloads\WhatsApp Image 2025-07-23 at 11.40.09 PM.jpeg" alt="My Photo" width="200">
+        <p><strong>Education Qualifications:</strong></p>
+        <ul>
+            <li>B.Tech in Computer Science</li>
+            <li>Intermediate - MPC</li>
+            <li>SSC - State Board</li>
+        </ul>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register">
+        <h2>Registration Form</h2>
+        <form onsubmit="alert('Saved your profile.'); return false;">
+            <label>Name:</label>
+            <input type="text" name="name" required><br>
+
+            <label>Father's Name:</label>
+            <input type="text" name="fathername" required><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" required><br>
+
+            <label>Address:</label>
+            <textarea name="address" required></textarea><br>
+
+            <label>Email:</label>
+            <input type="email" name="email" required><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+
+            <br><br>
+            <label>Qualification:</label>
+            <select name="qualification" required><br>
+                <option value="">--Select--</option>
+                <option value="ssc">SSC</option>
+                <option value="intermediate">Intermediate</option><br>
+                <option value="btech">B.Tech</option>
+            </select><br>
+
+            <label>Hobbies:</label>
+            <input type="checkbox" name="hobbies" value="reading"> Reading
+            <input type="checkbox" name="hobbies" value="music"> Music
+            <input type="checkbox" name="hobbies" value="sports"> Sports
+
+            <br><br>
+            <input type="submit" value="Submit" class="submit-btn">
+        </form>
+    </section>
+
+    <!-- Login Section -->
+    <section id="login">
+        <h2>Login Form</h2>
+        <form onsubmit="alert('Logged in!'); return false;">
+            <label>Login ID:</label>
+            <input type="text" name="loginid" required>
+
+            <label>Password:</label>
+            <input type="password" name="password" required>
+
+            <input type="submit" value="Login" class="submit-btn">
+        </form>
+    </section>
+
+</body>
+</html>
